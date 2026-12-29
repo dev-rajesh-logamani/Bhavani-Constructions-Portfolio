@@ -1,0 +1,55 @@
+{
+  "title": "Residential Site Works — Apr 2022",
+  "titleTa": "குடியிருப்பு கட்டுமானப் பணிகள் — ஏப் 2022",
+  "date": "Apr 2022",
+  "sortDate": "2022-04",
+  "year": "2022",
+  "location": "Tiruchendur Region",
+  "locationTa": "திருச்செந்தூர் பகுதி",
+  "category": "Residential Construction",
+  "categoryTa": "குடியிருப்பு கட்டுமானம்",
+  "status": "Completed",
+  "statusTa": "நிறைவுற்றது",
+  "summary": "High-resolution residential construction site photography captured in April 2022.",
+  "summaryTa": "ஏப்ரல் 2022 இல் பதிவு செய்யப்பட்ட உயர்-தெளிவு குடியிருப்பு கட்டுமானப் புகைப்படங்கள்.",
+  "featured": false,
+  "cover": "01.jpg",
+  "mediaMeta": {
+    "01.jpg": {
+      "type": "photo",
+      "captureDate": "Apr 2022",
+      "uploader": "Bala saravanan",
+      "dims": "5472x4104"
+    },
+    "02.jpg": {
+      "type": "photo",
+      "captureDate": "Apr 2022",
+      "uploader": "Bala saravanan",
+      "dims": "5272x3952"
+    },
+    "03.jpg": {
+      "type": "photo",
+      "captureDate": "Apr 2022",
+      "uploader": "Bala saravanan",
+      "dims": "7680x4320"
+    },
+    "04.jpg": {
+      "type": "photo",
+      "captureDate": "Apr 2022",
+      "uploader": "Bala saravanan",
+      "dims": "7680x4320"
+    },
+    "05.jpg": {
+      "type": "photo",
+      "captureDate": "Apr 2022",
+      "uploader": "Bala saravanan",
+      "dims": "7680x4320"
+    },
+    "06.jpg": {
+      "type": "photo",
+      "captureDate": "Apr 2022",
+      "uploader": "Bala saravanan",
+      "dims": "7680x4320"
+    }
+  }
+}

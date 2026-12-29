@@ -1,0 +1,23 @@
+{
+  "title": "Modern Villa — Your Project Title",
+  "titleTa": "நவீன இல்லம் — திட்டப் பெயர்",
+  "date": "Jan 2027",
+  "sortDate": "2027-01",
+  "year": "2027",
+  "location": "Virapandianpatanam",
+  "locationTa": "வீரபாண்டியபட்டணம்",
+  "category": "Residential Construction",
+  "categoryTa": "குடியிருப்பு கட்டுமானம்",
+  "status": "Completed",
+  "statusTa": "நிறைவுற்றது",
+  "summary": "Brief description of the plot, structural work, and finishing completed for this home.",
+  "summaryTa": "இந்த இல்லத்திற்காக மேற்கொள்ளப்பட்ட திட்டமிடல், கட்டுமானம் மற்றும் இறுதிப் பூச்சு பணிகளின் சுருக்கமான விவரம்.",
+  "featured": false,
+  "cover": "01.jpg",
+  "mediaMeta": {
+    "01.jpg": {
+      "caption": "Front elevation view",
+      "captureDate": "Jan 2027"
+    }
+  }
+}

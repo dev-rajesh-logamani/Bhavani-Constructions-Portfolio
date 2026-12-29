@@ -1,0 +1,74 @@
+{
+  "title": "Office Storefront & Sites — Oct 2022",
+  "titleTa": "அலுவலகம் மற்றும் தளங்கள் — அக் 2022",
+  "date": "Oct 2022",
+  "sortDate": "2022-10",
+  "year": "2022",
+  "location": "Kurinji Nagar, Virapandianpatanam",
+  "locationTa": "குறிஞ்சி நகர், வீரபாண்டியபட்டணம்",
+  "category": "Office & Site Updates",
+  "categoryTa": "அலுவலகம் & தளப் பதிவுகள்",
+  "status": "Completed",
+  "statusTa": "நிறைவுற்றது",
+  "summary": "R. Bhavani Constructions office exterior in Virapandianpatanam alongside high-resolution residential site photography uploaded in October 2022.",
+  "summaryTa": "வீரபாண்டியபட்டணத்தில் உள்ள R. பவானி கன்ஸ்ட்ரக்ஷன்ஸ் அலுவலகம் மற்றும் அக்டோபர் 2022 தளப் புகைப்படங்கள்.",
+  "featured": true,
+  "cover": "01.jpg",
+  "mediaMeta": {
+    "01.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000",
+      "caption": "R. Bhavani Constructions office storefront"
+    },
+    "02.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "3264x2448"
+    },
+    "03.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "3264x2448"
+    },
+    "04.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000"
+    },
+    "05.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000"
+    },
+    "06.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "3264x2448"
+    },
+    "07.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "6528x4896"
+    },
+    "08.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "6528x4896"
+    },
+    "09.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "6528x4896"
+    }
+  }
+}

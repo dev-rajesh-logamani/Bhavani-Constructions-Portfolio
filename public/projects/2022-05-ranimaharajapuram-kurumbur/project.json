@@ -1,0 +1,47 @@
+{
+  "title": "Ranimaharajapuram & Kurumbur Sites — May 2022",
+  "titleTa": "ராணிமகாராஜபுரம் & குரும்பூர் தளங்கள் — மே 2022",
+  "date": "May 2022",
+  "sortDate": "2022-05",
+  "year": "2022",
+  "location": "Ranimaharajapuram & Kurumbur",
+  "locationTa": "ராணிமகாராஜபுரம் & குரும்பூர்",
+  "category": "Elevations & Basement Works",
+  "categoryTa": "முகப்பு வடிவமைப்பு & அடித்தளப் பணி",
+  "status": "Completed",
+  "statusTa": "நிறைவுற்றது",
+  "summary": "Exterior elevation designs for the Ranimaharajapuram site and basement brickwork progress at the Kurumbur site.",
+  "summaryTa": "ராணிமகாராஜபுரம் தளத்தின் முகப்பு வடிவமைப்புகள் மற்றும் குரும்பூர் தளத்தின் அடித்தள செங்கல் கட்டுமானப் பணிகள்.",
+  "featured": true,
+  "cover": "01.jpg",
+  "mediaMeta": {
+    "01.jpg": {
+      "type": "photo",
+      "captureDate": "May 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "1772x2156",
+      "caption": "Elevations designs for Ranimaharajapuram site"
+    },
+    "02.jpg": {
+      "type": "photo",
+      "captureDate": "May 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "4192x3144",
+      "caption": "Basement brick work - kurumbur site"
+    },
+    "03.jpg": {
+      "type": "photo",
+      "captureDate": "May 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "1968x1983",
+      "caption": "Elevations designs for Ranimaharajapuram site"
+    },
+    "04.jpg": {
+      "type": "photo",
+      "captureDate": "May 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "3718x4192",
+      "caption": "Elevations designs for Ranimaharajapuram site"
+    }
+  }
+}

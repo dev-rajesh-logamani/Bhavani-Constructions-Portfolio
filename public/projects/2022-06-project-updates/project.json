@@ -1,0 +1,31 @@
+{
+  "title": "Site Progress — Jun 2022",
+  "titleTa": "கட்டுமான முன்னேற்றம் — ஜூன் 2022",
+  "date": "Jun 2022",
+  "sortDate": "2022-06",
+  "year": "2022",
+  "location": "Virapandianpatanam Area",
+  "locationTa": "வீரபாண்டியபட்டணம் பகுதி",
+  "category": "Site Progress",
+  "categoryTa": "கட்டுமான முன்னேற்றம்",
+  "status": "Completed",
+  "statusTa": "நிறைவுற்றது",
+  "summary": "Mid-2022 residential construction progress captures.",
+  "summaryTa": "ஜூன் 2022 கட்டுமானப் பணிகளின் புகைப்படப் பதிவுகள்.",
+  "featured": false,
+  "cover": "01.jpg",
+  "mediaMeta": {
+    "01.jpg": {
+      "type": "photo",
+      "captureDate": "Jun 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "3000x2000"
+    },
+    "02.jpg": {
+      "type": "photo",
+      "captureDate": "Jun 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "4740x3556"
+    }
+  }
+}

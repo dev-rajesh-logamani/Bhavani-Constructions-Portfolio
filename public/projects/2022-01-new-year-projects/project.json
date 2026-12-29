@@ -1,0 +1,31 @@
+{
+  "title": "Early 2022 Site Capture — Jan 2022",
+  "titleTa": "ஜனவரி 2022 தளப் பதிவுகள்",
+  "date": "Jan 2022",
+  "sortDate": "2022-01",
+  "year": "2022",
+  "location": "Virapandianpatanam",
+  "locationTa": "வீரபாண்டியபட்டணம்",
+  "category": "Site Photography",
+  "categoryTa": "தளப் புகைப்படங்கள்",
+  "status": "Completed",
+  "statusTa": "நிறைவுற்றது",
+  "summary": "Wide-angle architectural site photography uploaded in January 2022.",
+  "summaryTa": "ஜனவரி 2022 இல் பதிவு செய்யப்பட்ட அகலக்கோண தளப் புகைப்படங்கள்.",
+  "featured": false,
+  "cover": "01.jpg",
+  "mediaMeta": {
+    "01.jpg": {
+      "type": "photo",
+      "captureDate": "Jan 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "7680x4320"
+    },
+    "02.jpg": {
+      "type": "photo",
+      "captureDate": "Jan 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "7680x4320"
+    }
+  }
+}

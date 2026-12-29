@@ -1,0 +1,64 @@
+{
+  "title": "Dream Home Showcase — Feb 2022",
+  "titleTa": "கனவு இல்லத் தொகுப்பு — பிப் 2022",
+  "date": "Feb 2022",
+  "sortDate": "2022-02",
+  "year": "2022",
+  "location": "Virapandianpatanam & Tiruchendur",
+  "locationTa": "வீரபாண்டியபட்டணம் & திருச்செந்தூர்",
+  "category": "Completed Homes",
+  "categoryTa": "நிறைவுற்ற இல்லங்கள்",
+  "status": "Completed",
+  "statusTa": "நிறைவுற்றது",
+  "summary": "Affordable, high-quality residential builds showcased in February 2022 — \"உங்கள் கனவை நிஜமாக்கி தருகிறோம்.\"",
+  "summaryTa": "உங்கள் கனவை நிஜமாக்கி தருகிறோம் — தரமான மற்றும் நியாயமான விலையில் கட்டப்பட்ட இல்லங்கள்.",
+  "featured": false,
+  "cover": "01.jpg",
+  "mediaMeta": {
+    "01.jpg": {
+      "type": "photo",
+      "captureDate": "Feb 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "3264x2448"
+    },
+    "02.jpg": {
+      "type": "photo",
+      "captureDate": "Feb 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "3000x3999",
+      "caption": "We will build your dream home at affordable price, very high quality."
+    },
+    "03.jpg": {
+      "type": "photo",
+      "captureDate": "Feb 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "3264x2448"
+    },
+    "04.jpg": {
+      "type": "photo",
+      "captureDate": "Feb 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "2448x3264",
+      "caption": "உங்கள் கனவை நிஜமாக்கி தருகிறோம்."
+    },
+    "05.jpg": {
+      "type": "photo",
+      "captureDate": "Feb 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "2448x3264"
+    },
+    "06.jpg": {
+      "type": "photo",
+      "captureDate": "Feb 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "3264x2448",
+      "caption": "We will build your dream home at affordable price, very high quality."
+    },
+    "07.jpg": {
+      "type": "photo",
+      "captureDate": "Feb 2022",
+      "uploader": "Bhavani Constructions",
+      "dims": "1936x1089"
+    }
+  }
+}

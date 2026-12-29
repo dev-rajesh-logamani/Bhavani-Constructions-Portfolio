@@ -1,0 +1,451 @@
+{
+  "title": "Archive Collection — Dec 2021",
+  "titleTa": "முந்தைய பணிகள் தொகுப்பு — டிச 2021",
+  "date": "Dec 2021",
+  "sortDate": "2021-12",
+  "year": "2021",
+  "location": "Virapandianpatanam & Tiruchendur",
+  "locationTa": "வீரபாண்டியபட்டணம் & திருச்செந்தூர்",
+  "category": "Multi-Year Archive",
+  "categoryTa": "பல்லாண்டு பணிகள் தொகுப்பு",
+  "status": "Archive",
+  "statusTa": "தொகுப்பு",
+  "summary": "Comprehensive archive of structural, roofing, masonry, plastering, and completed building photos spanning 2007 to 2021.",
+  "summaryTa": "2007 முதல் 2021 வரையிலான அஸ்திவாரம், செங்கல் கட்டுமானம், கூரைப் பணி மற்றும் நிறைவுற்ற கட்டிடங்களின் விரிவான தொகுப்பு.",
+  "featured": false,
+  "cover": "01.jpg",
+  "mediaMeta": {
+    "01.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2019",
+      "uploader": "Bala saravanan",
+      "dims": "4608x3456"
+    },
+    "02.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "4608x3456"
+    },
+    "03.jpg": {
+      "type": "photo",
+      "captureDate": "Aug 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000"
+    },
+    "04.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2019",
+      "uploader": "Bhavani Constructions",
+      "dims": "4608x3456"
+    },
+    "05.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "4608x3456"
+    },
+    "06.jpg": {
+      "type": "photo",
+      "captureDate": "Aug 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "3000x4000"
+    },
+    "07.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "1152x864"
+    },
+    "08.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "884x663"
+    },
+    "09.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2019",
+      "uploader": "Bala saravanan",
+      "dims": "3456x4608"
+    },
+    "10.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "864x1152"
+    },
+    "11.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "1152x864"
+    },
+    "12.jpg": {
+      "type": "photo",
+      "captureDate": "Sep 2020",
+      "uploader": "Bala saravanan",
+      "dims": "3264x2448"
+    },
+    "13.jpg": {
+      "type": "photo",
+      "captureDate": "Jul 2019",
+      "uploader": "Bhavani Constructions",
+      "dims": "3456x4608"
+    },
+    "14.jpg": {
+      "type": "photo",
+      "captureDate": "Jun 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000"
+    },
+    "15.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "960x1280"
+    },
+    "16.jpg": {
+      "type": "photo",
+      "captureDate": "Sep 2021",
+      "uploader": "Bala saravanan",
+      "dims": "2448x3264"
+    },
+    "17.jpg": {
+      "type": "photo",
+      "captureDate": "May 2019",
+      "uploader": "Bala saravanan",
+      "dims": "4608x3456"
+    },
+    "18.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2021",
+      "uploader": "Bala saravanan",
+      "dims": "3264x2448"
+    },
+    "19.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2019",
+      "uploader": "Bhavani Constructions",
+      "dims": "4608x3456"
+    },
+    "20.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2019",
+      "uploader": "Bala saravanan",
+      "dims": "4608x3456"
+    },
+    "21.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "1152x864"
+    },
+    "22.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "1152x864"
+    },
+    "23.jpg": {
+      "type": "photo",
+      "captureDate": "Sep 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "6528x4896"
+    },
+    "24.jpg": {
+      "type": "photo",
+      "captureDate": "Mar 2019",
+      "uploader": "Bala saravanan",
+      "dims": "4608x3456"
+    },
+    "25.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "1619x729"
+    },
+    "26.jpg": {
+      "type": "photo",
+      "captureDate": "Mar 2020",
+      "uploader": "Bala saravanan",
+      "dims": "3000x4000"
+    },
+    "27.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2019",
+      "uploader": "Bhavani Constructions",
+      "dims": "4608x3456"
+    },
+    "28.jpg": {
+      "type": "photo",
+      "captureDate": "Mar 2019",
+      "uploader": "Bala saravanan",
+      "dims": "4608x3456"
+    },
+    "29.jpg": {
+      "type": "photo",
+      "captureDate": "Aug 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "3000x4000"
+    },
+    "30.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000"
+    },
+    "31.jpg": {
+      "type": "photo",
+      "captureDate": "May 2007",
+      "uploader": "Bhavani Constructions",
+      "dims": "2000x1500"
+    },
+    "32.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "1314x701"
+    },
+    "33.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2019",
+      "uploader": "Bhavani Constructions",
+      "dims": "3456x4608"
+    },
+    "34.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "6000x3375"
+    },
+    "35.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "1300x1600"
+    },
+    "36.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "2000x3000"
+    },
+    "37.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "1241x686"
+    },
+    "38.jpg": {
+      "type": "photo",
+      "captureDate": "Oct 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "4896x6528"
+    },
+    "39.jpg": {
+      "type": "photo",
+      "captureDate": "Mar 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "3000x4000"
+    },
+    "40.jpg": {
+      "type": "photo",
+      "captureDate": "Jul 2019",
+      "uploader": "Bhavani Constructions",
+      "dims": "4608x3456"
+    },
+    "41.jpg": {
+      "type": "photo",
+      "captureDate": "May 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "3000x4000"
+    },
+    "42.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "1619x729"
+    },
+    "43.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "1619x729"
+    },
+    "44.jpg": {
+      "type": "photo",
+      "captureDate": "Jun 2020",
+      "uploader": "Bala saravanan",
+      "dims": "504x568"
+    },
+    "45.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "1314x701"
+    },
+    "46.jpg": {
+      "type": "photo",
+      "captureDate": "May 2020",
+      "uploader": "Bala saravanan",
+      "dims": "3000x4000"
+    },
+    "47.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "6000x3375"
+    },
+    "48.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "1619x729"
+    },
+    "49.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "5000x2813"
+    },
+    "50.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x2250"
+    },
+    "51.jpg": {
+      "type": "photo",
+      "captureDate": "May 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000"
+    },
+    "52.jpg": {
+      "type": "photo",
+      "captureDate": "Aug 2019",
+      "uploader": "Bhavani Constructions",
+      "dims": "3456x4608"
+    },
+    "53.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x2250"
+    },
+    "54.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "5000x2813"
+    },
+    "55.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "1080x1212"
+    },
+    "56.jpg": {
+      "type": "photo",
+      "captureDate": "Jun 2020",
+      "uploader": "Bala saravanan",
+      "dims": "1180x722"
+    },
+    "57.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "4000x2250"
+    },
+    "58.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "5000x2813"
+    },
+    "59.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "4000x2250"
+    },
+    "60.jpg": {
+      "type": "photo",
+      "captureDate": "Sep 2021",
+      "uploader": "Bala saravanan",
+      "dims": "1280x720"
+    },
+    "61.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "3000x1687"
+    },
+    "62.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "5000x2813"
+    },
+    "63.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "3000x1687"
+    },
+    "64.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "1280x719"
+    },
+    "65.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "5000x2813"
+    },
+    "66.jpg": {
+      "type": "photo",
+      "captureDate": "Mar 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "1080x1428"
+    },
+    "67.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bala saravanan",
+      "dims": "3000x1687"
+    },
+    "68.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "5000x2813"
+    },
+    "69.jpg": {
+      "type": "photo",
+      "captureDate": "May 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000"
+    },
+    "70.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x2250"
+    },
+    "71.jpg": {
+      "type": "photo",
+      "captureDate": "May 2020",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000"
+    },
+    "72.jpg": {
+      "type": "photo",
+      "captureDate": "Dec 2021",
+      "uploader": "Bhavani Constructions",
+      "dims": "5000x2813"
+    }
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "title": "Recent Builds & Progress — Nov 2026",
+  "titleTa": "சமீபத்திய கட்டுமானப் பணிகள் — நவ 2026",
+  "date": "Nov 2026",
+  "sortDate": "2026-11",
+  "year": "2026",
+  "location": "Virapandianpatanam & Tiruchendur",
+  "locationTa": "வீரபாண்டியபட்டணம் & திருச்செந்தூர்",
+  "category": "Residential & Ongoing Sites",
+  "categoryTa": "குடியிருப்பு & நடைபெறும் பணிகள்",
+  "status": "Recent Upload",
+  "statusTa": "சமீபத்திய பதிவு",
+  "summary": "Latest architectural 3D renders, completed interior halls, active masonry/foundation sites, and video walkthrough thumbnails including the Jeyapal Illam exterior.",
+  "summaryTa": "ஜெயபால் இல்லம் உள்ளிட்ட சமீபத்திய 3D முகப்பு வடிவமைப்புகள், உட்புற ஹால் வேலைப்பாடுகள் மற்றும் நடைபெற்று வரும் கட்டுமானப் பணிகளின் தொகுப்பு.",
+  "featured": true,
+  "cover": "01.jpg",
+  "mediaMeta": {
+    "01.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1600x1247",
+      "caption": "Jeyapal Illam — 3D architectural exterior render"
+    },
+    "02.jpg": {
+      "type": "video",
+      "duration": "0:17",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "720x1280",
+      "caption": "Completed 2-story residential house walkthrough (0:17)"
+    },
+    "03.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4333x3249",
+      "caption": "Modern residential elevation render"
+    },
+    "04.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1600x1200",
+      "caption": "Active construction site with masonry structure"
+    },
+    "05.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1600x900",
+      "caption": "Foundation & plinth construction with rebar columns"
+    },
+    "06.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4080x3060",
+      "caption": "Completed interior hall with polished flooring & false ceiling"
+    },
+    "07.jpg": {
+      "type": "video",
+      "duration": "0:11",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "720x1280",
+      "caption": "Residential exterior plastering progress video (0:11)"
+    },
+    "08.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1600x1200"
+    },
+    "09.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "856x1144"
+    },
+    "10.jpg": {
+      "type": "video",
+      "duration": "0:21",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "720x1280"
+    },
+    "11.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3840x2160"
+    },
+    "12.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3840x2160"
+    },
+    "13.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "2880x2160"
+    },
+    "14.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4096x3072"
+    },
+    "15.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1181x957"
+    },
+    "16.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3840x2160"
+    },
+    "17.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "2296x4080"
+    },
+    "18.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1600x900"
+    },
+    "19.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4080x3060"
+    },
+    "20.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "5760x4320"
+    },
+    "21.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1280x744"
+    },
+    "22.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4096x3072"
+    },
+    "23.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "2560x1440"
+    },
+    "24.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3240x4320"
+    },
+    "25.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1600x1200"
+    },
+    "26.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4080x3060"
+    },
+    "27.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "996x1496"
+    },
+    "28.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3368x2544"
+    },
+    "29.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "2868x2152"
+    },
+    "30.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "2296x4080"
+    },
+    "31.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "5760x4320"
+    },
+    "32.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3840x2160"
+    },
+    "33.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "5760x4320"
+    },
+    "34.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "7680x4320"
+    },
+    "35.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1932x2576"
+    },
+    "36.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3072x4096"
+    },
+    "37.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1620x2160"
+    },
+    "38.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3000x4000"
+    },
+    "39.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3000x4000"
+    },
+    "40.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4096x3072"
+    },
+    "41.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1600x900"
+    },
+    "42.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1254x1254"
+    },
+    "43.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1080x764"
+    },
+    "44.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "960x1280"
+    },
+    "45.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4096x3072"
+    },
+    "46.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4080x3060"
+    },
+    "47.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1600x1200"
+    },
+    "48.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "1600x1200"
+    },
+    "49.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4000x3000"
+    },
+    "50.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "3240x4320"
+    },
+    "51.jpg": {
+      "type": "photo",
+      "captureDate": "Nov 2026",
+      "uploader": "Bhavani Constructions",
+      "dims": "4096x2304"
+    }
+  }
+}
